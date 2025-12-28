@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="km">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>វិទ្យាស្ថានបច្ចេកវិទ្យាកំពង់ស្ពឺ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Siemreap&family=Moul&family=Bokor&family=Battambang:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Siemreap', sans-serif;
+      }
+      .font-header {
+        font-family: 'Battambang', cursive;
+      }
+      .font-moul {
+        font-family: 'Moul', cursive;
+      }
+      .font-bokor {
+        font-family: 'Bokor', cursive;
+      }
+      .font-siemreap {
+        font-family: 'Siemreap', sans-serif;
+      }
+      
+      /* Improved Print Styles */
+      @media print {
+        @page {
+          size: A4;
+          margin: 0;
+        }
+        body {
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+          background-color: white !important;
+          overflow: visible !important;
+          height: auto !important;
+        }
+        .no-print {
+          display: none !important;
+        }
+        .print-only {
+          display: block !important;
+        }
+        /* Ensure the printable container takes full width/height */
+        #printable-content {
+          width: 100% !important;
+          margin: 0 !important;
+          padding: 0 !important;
+          position: absolute;
+          left: 0;
+          top: 0;
+        }
+        /* Hide scrollbars and standard layout containers */
+        aside, nav, header, footer, .scrollbar-hide {
+          display: none !important;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "recharts": "https://esm.sh/recharts@^3.6.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-50 text-gray-900 h-screen overflow-hidden">
+    <div id="root" class="h-full"></div>
+  </body>
+</html>
